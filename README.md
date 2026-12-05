@@ -46,6 +46,10 @@ Standardised protocol for connecting AI models to external tools and data source
 ### GenUX (Generative UX)
 AI-native interfaces: JSON auto-render for instant data visualization and harness integration for iterative code generation with live preview.
 
+## Video Walkthrough
+
+[Video Walkthrough](https://drive.google.com/file/d/15o4eS_ykj5T11UfawDGIvQnD-aYpegcU/view?usp=sharing)
+
 ## Author
 
 Nikita Memane — CMPE-297 Special Topics, Fall 2026
